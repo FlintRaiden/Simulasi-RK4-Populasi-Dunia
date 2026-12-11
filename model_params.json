@@ -1,0 +1,9 @@
+{
+  "r": 0.0264,
+  "K": 13.12,
+  "P0": 2.54313,
+  "tahun_awal": 1951,
+  "tahun_akhir_data": 2023,
+  "rmse_miliar": 0.02913,
+  "satuan": "miliar jiwa"
+}
